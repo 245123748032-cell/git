@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Indian Voter ID Card</title>
+
+<style>
+
+body{
+    background:#e6e6e6;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* CARD BOX */
+.card{
+    width:650px;
+    height:380px;
+    margin:40px auto;
+    background:white;
+    border:3px solid #000;
+    box-shadow:0px 0px 15px rgba(0,0,0,0.3);
+}
+
+/* HEADER */
+.header{
+    background:#f28c28;
+    color:white;
+    text-align:center;
+    padding:8px;
+    font-weight:bold;
+    border-bottom:3px solid green;
+}
+
+.header h2{
+    margin:2px;
+    font-size:22px;
+}
+
+.header h3{
+    margin:2px;
+    font-size:14px;
+}
+
+/* CONTENT */
+.content{
+    display:flex;
+    padding:15px;
+}
+
+/* LEFT PHOTO */
+.photo{
+    width:200px;
+    text-align:center;
+}
+
+.photo img{
+    width:150px;
+    height:180px;
+    border:2px solid black;
+}
+
+.sign{
+    margin-top:10px;
+    font-size:12px;
+    border-top:1px solid #000;
+    padding-top:4px;
+}
+
+/* RIGHT DETAILS */
+.details{
+    flex:1;
+    padding-left:15px;
+}
+
+.details table{
+    width:100%;
+    font-size:15px;
+}
+
+.details td{
+    padding:6px;
+}
+
+.label{
+    font-weight:bold;
+    width:180px;
+}
+
+/* FOOTER */
+.footer{
+    border-top:2px solid #000;
+    margin-top:10px;
+    padding:8px;
+    font-size:14px;
+}
+
+.epic{
+    color:red;
+    font-weight:bold;
+    font-size:18px;
+    text-align:right;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <!-- HEADER -->
+    <div class="header">
+        <h2>भारत निर्वाचन आयोग</h2>
+        <h3>Election Commission of India</h3>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content">
+
+        <!-- PHOTO -->
+        <div class="photo">
+            <img src="https://via.placeholder.com/150x180" alt="Photo">
+            <div class="sign">Holder's Signature</div>
+        </div>
+
+        <!-- DETAILS -->
+        <div class="details">
+            <table>
+                <tr>
+                    <td class="label">Name</td>
+                    <td>: NANDITA REDDY</td>
+                </tr>
+                <tr>
+                    <td class="label">Father's Name</td>
+                    <td>: RAJESH REDDY</td>
+                </tr>
+                <tr>
+                    <td class="label">Gender</td>
+                    <td>: Female</td>
+                </tr>
+                <tr>
+                    <td class="label">Date of Birth</td>
+                    <td>: 03/11/2005</td>
+                </tr>
+                <tr>
+                    <td class="label">Address</td>
+                    <td>: Habsiguda, Hyderabad,<br> Telangana - 500007</td>
+                </tr>
+                <tr>
+                    <td class="label">State</td>
+                    <td>: Telangana</td>
+                </tr>
+            </table>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <div class="epic">EPIC No: TGS1234567</div>
+        Issuing Authority: Electoral Registration Officer
+    </div>
+
+</div>
+
+</body>
+</html>
+
